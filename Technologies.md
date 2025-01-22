@@ -41,6 +41,14 @@ Even better, there are a lot of examples to create microservices with it.
 
 **Warning**: *Although we could have used the new .NET 8 minimal APIs, we chose to use ASP.NET Core because it is more mature and has more features out of the box. This makes it easier to develop BUT also heavier in terms of resources, making it less efficient than lighter alternatives for small, microservices applications.
 
+### Newtonsoft.Json
+
+We use **Newtonsoft.Json** instead of the default `JsonSerializer` from the .NET standard library. Here are the reasons why we chose it:
+
+- **Mature Ecosystem & Proven Reliability**: Newtonsoft.Json has been around longer and provides extensive documentation and community support.
+- **Advanced Features**: It offers robust features such as custom converters, advanced serialization settings, and flexible handling of polymorphic types, which are critical for our project (especially when dealing with dynamic untyped inputs).
+- **Better Non-ASCII Character Handling**: Newtonsoft.Json has better support for handling non-ASCII characters and encoding issues, which is essential for internationalization and localization (this project is designed to be used with french documents).
+
 ## Astah UML 10
 We chose Astah UML for all our UML diagrams because it is a tool that can produce high-quality UML diagrams in a really short time and in a uniform way (things described in a class diagram can be reused in a sequence diagram, etc.).
 
