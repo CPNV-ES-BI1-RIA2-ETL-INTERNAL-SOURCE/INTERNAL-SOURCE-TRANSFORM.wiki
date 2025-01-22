@@ -6,5 +6,5 @@
 - [Technologies](Technologies)
 
 ## Features
-- [Business Transformer](Features/BusinessTransformer)
-- [Document Parser](Features/DocumentParser)
+- [Business Transformer](BusinessTransformer)
+- [Document Parser](DocumentParser)
