@@ -41,7 +41,7 @@ Even better, there are a lot of examples to create microservices with it.
 
 **Warning**: *Although we could have used the new .NET 8 minimal APIs, we chose to use ASP.NET Core because it is more mature and has more features out of the box. This makes it easier to develop BUT also heavier in terms of resources, making it less efficient than lighter alternatives for small, microservices applications.
 
-## Astah UML 8.4
+## Astah UML 10
 We chose Astah UML for all our UML diagrams because it is a tool that can produce high-quality UML diagrams in a really short time and in a uniform way (things described in a class diagram can be reused in a sequence diagram, etc.).
 
 We can also freely choose the placement of elements (to demonstrate, for example, the application's layers).
