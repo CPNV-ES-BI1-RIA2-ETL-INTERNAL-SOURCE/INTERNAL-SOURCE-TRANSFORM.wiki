@@ -31,7 +31,131 @@ For this project, we have two parts :
 - Comprehensive error handling includes checks for out-of-range indices, invalid formats, and missing keys in dynamic objects.
 - Custom exceptions, such as `InvalidInputFormatException`, are thrown when the input data violates the expected schema.
 - Note that, to catch all project related exception, we use interfaces instead of concrete classes so we can reserve inheritance for custom typed system exception like `ArgumentException`.
-- 
+
+### Example of mapping
+- **Input Schema:**
+```json
+[
+  {
+    "from": 0,
+    "onlyBag": true,
+    "name": "Name",
+    "methods": [
+      {
+        "name": "RemovePrefixes",
+        "parameters": {
+          "prefixes": ["Bahnhof","Station"],
+          "separator": "/"
+        }
+      }
+    ]
+  },
+  {
+    "from": 2,
+    "name": "Departures",
+    "methods": [
+      {
+        "name": "ProcessArray",
+        "parameters": {
+          "fields": [
+            {
+              "from": "Ligne",
+              "name": "Train",
+              "methods": [
+                {
+                  "name": "Regex",
+                  "parameters": {
+                    "pattern": "(?<G>[A-Z]+)\\s*(?<L>\\d+)?"
+                  }
+                },
+                {
+                  "name": "EmptyToNull",
+                  "parameters": {}
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+]
+```
+
+- **Explanation of the mapping:**
+At the root level, we have two `FieldMapping` objects with these properties:
+- `from`: The index of the row in the input data (if array) or the key in the input object / dictionary.
+- `name`: The name of the field in the output JSON.
+- `methods`: A list of transformations to apply to the field (can be chained).
+- `onlyBag`: If true, the field will be stored in the bag and not output directly.
+
+Each `Method` object has these properties:
+- `name`: The name of the method to apply.
+- `parameters`: A dictionary of parameters to pass to the method (structure depends on the method).
+- `metaParameters`: A list of `MetaParameter` objects that define dynamic parameters based on the bag (resolved at runtime and then passed to the method as parameters).
+---
+
+#### Commonly used methods
+##### 1. **`RemovePrefixes`**
+- **Input:** (string)
+- **Purpose:** Removes specific prefixes from a string.
+- **Parameters:**
+  - `prefixes` (string[]): The list of prefixes to remove.
+  - `separator` (string): A character separator used to strip concatenated prefixes.
+- **Returns:** (string) The input string with the specified prefixes removed.
+
+##### 2. **`ParseLocalisedDate`**
+- **Input:** (string)
+- **Purpose:** Parses a date string in a specific format and culture.
+- **Parameters:**
+  - `format` (string): The expected date format (e.g., `"dd/MM/yyyy"`).
+  - `cultures` (string[]): A list of culture codes for localization (e.g., `"en-US"`, `"de-DE"`).
+- **Returns:** (DateTime) The parsed date value.
+
+##### 3. **`Split`**
+- **Input:** (string)
+- **Purpose:** Splits a string into parts based on a given separator.
+- **Parameters:**
+  - `separator` (string): The character or substring to use as a delimiter.
+- **Returns:** (string[]) An array of substrings.
+
+##### 4. **`Regex`**
+- **Input:** (string)
+- **Purpose:** Applies a regular expression to a string and extracts matching groups.
+- **Parameters:**
+  - `pattern` (string): The regex pattern to match.
+- **Returns:** (Dictionary<string, string>) A dictionary of named groups and their corresponding values.
+
+##### 5. **`SplitLetterNumber`**
+- **Input:** (string)
+- **Purpose:** Splits a string into its letter and number components.
+- **Returns:** (Dictionary<string, string>) A dictionary with keys `"Letter"` and `"Number"`.
+
+##### 6. **`EmptyToNull`**
+- **Input:** (string, Dictionary, Array)
+- **Purpose:** Converts empty strings or objects with empty values to `null` (properties, elements or simple value).
+- **Returns:** (string or object) The input value or `null` if it is empty (or key - values / elements with null instead of empty value).
+
+##### 7. **`Take`**
+- **Input:** (string, Dictionary, Array)
+- **Purpose:** Retrieves a specific property or key from an object or array.
+- **Parameters:**
+  - `property` (string): The name of the property to extract.
+- **Returns:** (string or object) The value of the specified property or key.
+
+##### 8. **`ProcessArray`**
+- **Input:** (Array<Object>)
+- **Purpose:** Processes an array by applying nested field mappings to each element.
+- **Parameters:**
+  - `fields` (list): The mapping definitions for the elements within the array (similar to the root level).
+  - `parentFields` (list, optional): Additional mappings for shared parent fields.
+- **Returns:** (Array<Object>) The transformed array with nested mappings applied.
+
+##### 9. **`CombineDateTime`**
+- **Input:** (TimeSpan, DateTime)
+- **Purpose:** Combines a `TimeSpan` (e.g., `"12:30"`) with a `DateTime` (e.g., `"2025-01-23"`) into a single `DateTime`.
+- **Parameters:**
+  - `dateToAppend` (DateTime): The base date to append the time to.
 ---
 
 ## Tests
