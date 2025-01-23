@@ -16,4 +16,5 @@ For this project, we have two parts:
 - Significant time has been invested in testing this project. Tests are written in BDD style and should validate (and be the source of truth about) the project's requirements and acceptance criteria.  
 - The tests are written using NUnit3 and use the interface to test the implementation.  
 - It's expected that any implementation of the interfaces will pass the tests.  
-- Tests MUST be maintained at 100% code coverage.
+- We expect all maintainers to maintain 100% of code coverage for the tests + test for principal exceptions + test for principal edge cases.
+
