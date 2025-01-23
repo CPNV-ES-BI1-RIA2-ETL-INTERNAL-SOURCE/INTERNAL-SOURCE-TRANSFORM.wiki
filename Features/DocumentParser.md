@@ -17,11 +17,13 @@ For this project, we have two parts:
 - Has strong dependencies on the table format which add some constraints to the input that can be sent to the API. In the other hand it allows this class to be a all in one that strongly relieves the rest of the document parser.
 
 ## Key Features and Implementation Details
+### Document parsing 
+- **String parsing**: As the only "complex" parsing case is from the table, every strings out of these are simply kept as they are.
 ### Table parsing 
 _(a line = a row from the table)_
 - **Table detection**: As the "Extract" provides strings from PDFs, their main behaviors is to be read by humans which makes these looking like standard words or sentences. In contrast, tables, which are visually sorted elements, add a lot of white space to the OCR results. By being the only relevant way to technically recognize a table, the document parser detect table when the line contains 3 white spaces in a row.
 - **Headers definition**: Headers are the very first line of a table. By following this logic, When a table is detected, the first iteration is used to define the headers then the other ones to parse the values.
-- **Columns definition**: To keep the information of which headers is link to any value from any line, the parser should know about the columns definitions. It is done by getting the index of each first letter from every headers as a "column starting boundary". As the PDFs may adapt the column spacing depending on the content of the pages, the headers has to be redefined on each one of these to make sure that the column definition is still matching the input (headers can be redefined by simply using the exact same name as the one on the top of the table).
+- **Columns definition**: To keep the information of which value belongs to which header, the parser should know about the columns definitions. It is done by getting the index of each first letter from every headers as a "column starting boundary". As the PDFs may adapt the column spacing depending on the content of the pages, the headers has to be redefined on each one of these to make sure that the column definition is still matching the input (headers can be redefined by simply using the exact same name as the one on the top of the table).
 - **Value parsing**: On the read of a line, the parser will take each chars from a column start up to the first char of the next column (unincluded) trim this string then return the entire processed line as a key:value object.
 
 ### Example of a table 
