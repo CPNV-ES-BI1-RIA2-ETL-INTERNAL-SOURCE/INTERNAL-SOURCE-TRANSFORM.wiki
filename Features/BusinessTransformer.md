@@ -31,7 +31,6 @@ For this project, we have two parts :
 - Comprehensive error handling includes checks for out-of-range indices, invalid formats, and missing keys in dynamic objects.
 - Custom exceptions, such as `InvalidInputFormatException`, are thrown when the input data violates the expected schema.
 - Note that, to catch all project related exception, we use interfaces instead of concrete classes so we can reserve inheritance for custom typed system exception like `ArgumentException`.
-- 
 ---
 
 ## Tests
