@@ -16,9 +16,8 @@ To begin using or contributing to the project, visit the [README.md](https://git
 
 ### Architecture Overview
 The solution consists of the following key components:
-- **Common Interfaces**: Defines shared interfaces for communication between modules.
-- **Document Parser**: Converts raw PDF-extracted text into structured formats.
-- **Business Transformer**: Processes parsed data to derive business insights.
+- **Document Parser**: Converts  raw file line by line (as a json array of strings) into structured formats.
+- **Business Transformer**: Processes parsed data to drive business insights.
 - **RESTful API**: Exposes endpoints for consuming the transformed data.
 
 Refer to the [UML Diagrams](../Doc/UML.asta) for visual representations of the architecture and dependencies.
