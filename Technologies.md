@@ -23,14 +23,11 @@ We chose .NET 8 because it is the latest stable version of .NET, and it is suppo
 It unified the .NET platform, which was previously fragmented into .NET Framework, .NET Core, and Xamarin/Mono.
 We can now use the same libraries and tools for all .NET applications, which makes it easier to maintain and develop applications (and is cross-platform).
 
-### NUnit3
-We chose NUnit3 as the testing framework because it is a widely used testing framework for .NET applications with a lot of examples and documentation available online.
+### xUnit
+We chose xUnit as the testing framework because it is a widely used testing framework for .NET applications with a lot of examples and documentation available online.
 It is also compatible with the .NET 8 framework.
 
-We could have used the new MSTest, but NUnit3 is more widely used and has more features.
-
-Note: An exception for the end-to-end test project, which uses XUnit, as recommended by Microsoft (there is no support for NUnit 3).
-**For future releases, we'll be running all tests on XUnit for greater consistency**.
+We could have used the new MSTest, but xUnit is more widely used and has more features.
 
 ### ASP.NET Core
 We chose ASP.NET Core as the web server because it is a widely used web server for .NET applications with a lot of examples and documentation available online.

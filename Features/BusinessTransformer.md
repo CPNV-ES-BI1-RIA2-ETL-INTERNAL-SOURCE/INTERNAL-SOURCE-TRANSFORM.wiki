@@ -161,6 +161,6 @@ Each `Method` object has these properties:
 ## Tests
 - A lot of times has been put into the tests of this project. They are written in BDD style and should validate (and be the source of truth about) the requirements of the project. These should equal the requirements of the project / acceptance criteria.
 - All implementations classes of this project rely on interfaces.
-- The tests are written using NUnit3 and use the interface to test the implementation.
+- The tests are written using xUnit and use the interface to test the implementation.
 - It's expected that any implementation of the interfaces will pass the tests.
 - We expect all maintainers to maintain 100% of code coverage for the tests + test for principal exceptions + test for principal edge cases.
