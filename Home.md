@@ -16,8 +16,8 @@ To begin using or contributing to the project, visit the [README.md](https://git
 
 ### Architecture Overview
 The solution consists of the following key components:
-- **Document Parser**: Converts  raw file line by line (as a json array of strings) into structured formats.
-- **Business Transformer**: Processes parsed data to drive business insights.
+- **[Document Parser](https://github.com/CPNV-ES-BI1-RIA2-ETL-INTERNAL-SOURCE/INTERNAL-SOURCE-TRANSFORM/wiki/DocumentParser/)**: Converts  raw file line by line (as a json array of strings) into structured formats.
+- **[Business Transformer](https://github.com/CPNV-ES-BI1-RIA2-ETL-INTERNAL-SOURCE/INTERNAL-SOURCE-TRANSFORM/wiki/BusinessTransformer)**: Processes parsed data to drive business insights.
 - **RESTful API**: Exposes endpoints for consuming the transformed data.
 
 Refer to the [UML Diagrams](../Doc/UML.asta) for visual representations of the architecture and dependencies.
