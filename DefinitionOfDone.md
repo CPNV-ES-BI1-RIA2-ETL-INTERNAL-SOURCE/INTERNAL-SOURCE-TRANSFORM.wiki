@@ -5,16 +5,26 @@
 - Branches follow the [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
 - Before any code is merged in develop, it must be reviewed and approved by an other person. 
   - This other person also guarantees compliance with the definition of done + task acceptance criteria.
-  - Update the exported image of the class diagram - only at the end of the functionality (not necessarily after each modification).
   - Delete old features (local and distant) after merge
 - Branch and commit strategies are strictly applied
   - Make sure that the prefix verb (when using conventional commits) used at the time of commit is the correct one.
   - The name of a feature is in snake_case : `feature/feature_branch`.
   - A feature branch corresponds to a task or story. In the event of a refactor or fixes related to this feature, it can be reopened (don't make a refactor/feature_name branch).
+- A global refactor impacting the whole project can be done directly on develop branch.
 ## Development practices
 - Code respect [Microsoft C# Coding Conventions](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions).
 - Any class that is used by another must provide an interface, to facilitate the principles of dependency injection and mocking (except for structures with no logic and simple utilities).
+- Log crucial information (like exceptions) with a logger.
+  - Exceptions rethrown must not lost the initial stack trace and message.
+### Tests
 - Default to behavior-driven development / test behavior rather than code. In the rare case where a unit test does not follow BDD principles, this choice must be justified.
+- Use Assetions on Setup so the test can fail early and not for the wrong reason.
+## Conception
+- Class diagrams are up to date.
+- A image preview is exported at the enf of sprint (not after each modification).
+- The class diagram is in the main repository and tracked with the code.
+- External dependencies (at least, important ones) are mentioned in the class diagram.
+- Class diagram must not be coupled with a specific coding language (things like naming, array, etc. use the UML standard and not the language standard).
 ## End-of-sprint reports
 - They take shape as issues on GitHub
 - There are a succinct, readable summary of what happened
@@ -47,6 +57,7 @@
 - Readme have licence mentioned with a link to it
 - Different commands to create a flavored deliverable for environment like dev or prod (because dependencies will not be the same, build is optimized or debuggable, etc.) 
   - .env should have one version per environment
+- Mention test coverage in the readme
 ### Wiki (how to + why content)
 - Don't include usage example code in wiki, link to a test class instead
 - Diagrams linked and specific to a given moment in development (such as class diagrams) must not appear in the wiki. These should exist only in the main repository and tracked with the code.
