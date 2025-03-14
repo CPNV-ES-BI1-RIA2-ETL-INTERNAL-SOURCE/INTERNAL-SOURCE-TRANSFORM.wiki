@@ -81,8 +81,11 @@ We use [**Newtonsoft.Json**](https://www.newtonsoft.com/json) instead of the def
 - **Better Non-ASCII Character Handling**: Newtonsoft.Json has better support for handling non-ASCII characters and encoding issues, which is essential for internationalization and localization (this project is designed to be used with french documents).
 
 ## Astah UML 10
-We chose Astah UML for all our UML diagrams because it is a tool that can produce high-quality UML diagrams in a really short time and in a uniform way (things described in a class diagram can be reused in a sequence diagram, etc.).
+We chose [Astah UML](https://astah.net/products/astah-uml/) for all our UML diagrams because it is a tool that can produce high-quality UML diagrams in a really short time and in a uniform way (things described in a class diagram can be reused in a sequence diagram, etc.). We can safely assume that maintainers of this project are already used to using this program, which saves them a considerable amount of time.
 
 We can also freely choose the placement of elements (to demonstrate, for example, the application's layers).
 
 But, unlike document as code like PlantUml or mermaid, this requires tracking changes on Git in binary form (which is not practical). To resolve this, each feature has it's own astah file, and we can simpliy move the information to the master UML.astah file after the feature is merged. If features need to change a dependency, the developer will have to update the master UML file in develop branch and merge it back to the feature branch.
+
+- [Some good uses cases are discussed here (why planuml fails in certain situations)](https://news.ycombinator.com/item?id=26980704)
+- [The pros and cons of diagram-as-code for software architecture](https://icepanel.io/blog/2025-02-05-the-pros-and-cons-of-diagram-as-code-for-software-architecture)
