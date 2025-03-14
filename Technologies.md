@@ -1,6 +1,6 @@
 ﻿# Technologies used for this project
 ## C# with .NET 8
-The project is written in C# using .NET 8.0.
+The project is written in [C#](https://dotnet.microsoft.com/fr-fr/languages/csharp) using [.NET 8.0.](https://dotnet.microsoft.com/fr-fr/learn/dotnet/what-is-dotnet)
 
 We needed a strongly typed, widely recognized language with excellent community support that could cope with making apis rest.
 In addition, the language had to meet these constraints:
@@ -8,7 +8,7 @@ In addition, the language had to meet these constraints:
 - Cross-platform support
 - An object-oriented web server
 - Language must be compatible with SDKs (like AWS S3)
-- Easily containerize the application
+- [Easily containerize the application](https://servicestack.net/posts/net8-docker-containers)
 - Support dependency injection with ease
 - Reliable toolchain (like type safety), making it easier to reduce runtime errors
 
@@ -19,8 +19,11 @@ We could also have used these languages (which meet the requirements):
 Besides, it's a language that has already been seen and mastered by the developers of this service.
 
 ### .NET 8
-We chose .NET 8 because it is the latest stable version of .NET, and it is supported by Microsoft. 
+We chose .NET 8 because it is the latest stable version (* was in december 2024) of .NET, and it is supported by Microsoft.
 It unified the .NET platform, which was previously fragmented into .NET Framework, .NET Core, and Xamarin/Mono.
+- [See what's new](https://www.codemotion.com/magazine/languages/net-8-features/)
+- [Microsoft patch node](https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-8/runtime)
+
 We can now use the same libraries and tools for all .NET applications, which makes it easier to maintain and develop applications (and is cross-platform).
 
 ### xUnit
@@ -59,6 +62,15 @@ Plus, it already contains a lot of features out of the box, like **dependency in
 Even better, there are a lot of examples to create microservices with it.
 
 **Warning**: *Although we could have used the new .NET 8 minimal APIs, we chose to use ASP.NET Core because it is more mature and has more features out of the box. This makes it easier to develop BUT also heavier in terms of resources, making it less efficient than lighter alternatives for small, microservices applications.
+
+Additionnal sources
+- https://stackshare.io/stackups/c-sharp-vs-spring-boot
+- https://www.reddit.com/r/dotnet/comments/10yw4jp/religious_topic_net_corec_vs_nodejstypescript_for/
+- https://stackshare.io/stackups/dot-net-core-vs-nodejs-vs-spring-boot
+- https://www.linkedin.com/pulse/nodejs-api-vs-net-core-amit-khese-9cv9f
+- https://dotnet.microsoft.com/en-us/apps/aspnet/apis
+- https://www.linkedin.com/pulse/aspnet-core-vs-java-spring-boot-comprehensive-george-lebbos
+- https://learn.microsoft.com/en-us/aspnet/core/fundamentals/best-practices?view=aspnetcore-9.0
 
 ### Newtonsoft.Json
 
