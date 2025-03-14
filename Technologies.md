@@ -27,10 +27,15 @@ It unified the .NET platform, which was previously fragmented into .NET Framewor
 We can now use the same libraries and tools for all .NET applications, which makes it easier to maintain and develop applications (and is cross-platform).
 
 ### xUnit
-We chose xUnit as the testing framework because it is a widely used testing framework for .NET applications with a lot of examples and documentation available online.
+We chose [xUnit](https://xunit.net/) as the testing framework because it is a widely used testing framework for .NET applications with a lot of examples and documentation available online.
 It is also compatible with the .NET 8 framework.
 
 We could have used the new MSTest, but xUnit is more widely used and has more features.
+
+- [NUnit vs. XUnit vs. MSTest: Unit Testing Frameworks](https://www.lambdatest.com/blog/nunit-vs-xunit-vs-mstest/)
+- [XUnit In ASP.NET Core – What You Need To Know To Start](https://dev.to/devleader/xunit-in-aspnet-core-what-you-need-to-know-to-start-4p05)
+- [Getting Started with xUnit.net - Official doc](https://xunit.net/docs/getting-started/v2/netfx/visual-studio)
+- [NUnit vs xUnit vs MSTest: .NET Unit Testing Framework Comparison](https://daily.dev/blog/nunit-vs-xunit-vs-mstest-net-unit-testing-framework-comparison)
 
 #### Moq
 [Moq](https://github.com/devlooped/moq) is a **lightweight and [widely used](https://www.reddit.com/r/dotnet/comments/1ebw40n/moq_v_nsubstitute_v_fakeiteasy_nuget_download/?rdt=34821)** mocking framework for .NET, offering flexibility and ease of use.  
