@@ -49,7 +49,7 @@ We could have used the new MSTest, but xUnit is more widely used and has more fe
 Moq is ideal when testing behavior-driven components and is the standard when used with XUnit.
 
 - [Moq vs NSubstitute vs FakeItEasy - Which one to choose?](https://blog.elmah.io/moq-vs-nsubstitute-vs-fakeiteasy-which-one-to-choose/)
-- [[Looking for the best opensource Mocking framework for .net](https://stackoverflow.com/questions/807646/looking-for-the-best-opensource-mocking-framework-for-net)](https://stackoverflow.com/questions/807646/looking-for-the-best-opensource-mocking-framework-for-net)
+- [Looking for the best opensource Mocking framework for .net](https://stackoverflow.com/questions/807646/looking-for-the-best-opensource-mocking-framework-for-net)
 
 ### ASP.NET Core
 We chose ASP.NET Core as the web server because it is a widely used web server for .NET applications with a lot of examples and documentation available online.
