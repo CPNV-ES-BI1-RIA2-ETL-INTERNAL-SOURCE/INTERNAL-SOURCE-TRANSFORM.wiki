@@ -37,6 +37,8 @@ We could have used the new MSTest, but xUnit is more widely used and has more fe
 - [Getting Started with xUnit.net - Official doc](https://xunit.net/docs/getting-started/v2/netfx/visual-studio)
 - [NUnit vs xUnit vs MSTest: .NET Unit Testing Framework Comparison](https://daily.dev/blog/nunit-vs-xunit-vs-mstest-net-unit-testing-framework-comparison)
 
+Note : *Previously, some of the solution's C# projects used NUnit, but to standardize the project and dependencies, we chose to migrate them to XUnit, as the end-to-end test project was obliged to depend on it.*
+
 #### Moq
 [Moq](https://github.com/devlooped/moq) is a **lightweight and [widely used](https://www.reddit.com/r/dotnet/comments/1ebw40n/moq_v_nsubstitute_v_fakeiteasy_nuget_download/?rdt=34821)** mocking framework for .NET, offering flexibility and ease of use.  
 
