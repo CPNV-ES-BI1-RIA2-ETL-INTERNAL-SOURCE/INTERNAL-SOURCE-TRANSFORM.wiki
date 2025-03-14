@@ -29,6 +29,28 @@ It is also compatible with the .NET 8 framework.
 
 We could have used the new MSTest, but xUnit is more widely used and has more features.
 
+#### Moq
+[Moq](https://github.com/devlooped/moq) is a **lightweight and [widely used](https://www.reddit.com/r/dotnet/comments/1ebw40n/moq_v_nsubstitute_v_fakeiteasy_nuget_download/?rdt=34821)** mocking framework for .NET, offering flexibility and ease of use.  
+
+### **Advantages:**  
+- **Less boilerplate:** No need to manually implement fake dependencies.  
+- **Powerful verification:** Supports argument validation and call tracking.  
+- **Seamless integration:** Works well with dependency injection.  
+- **Improved readability:** Concise and maintainable test code.  
+
+### **Disadvantages:**  
+- **External dependency:** Requires adding the Moq package.  
+- **Limited to method calls:** May not cover all testing needs, such as state-based assertions.  
+
+### **Alternatives:**  
+- **Manual fakes**: Full control but require extra effort.  
+- **Other frameworks (e.g., NSubstitute)**: Simpler syntax but fewer features and less used.
+
+Moq is ideal when testing behavior-driven components and is the standard when used with XUnit.
+
+- [Moq vs NSubstitute vs FakeItEasy - Which one to choose?](https://blog.elmah.io/moq-vs-nsubstitute-vs-fakeiteasy-which-one-to-choose/)
+- [[Looking for the best opensource Mocking framework for .net](https://stackoverflow.com/questions/807646/looking-for-the-best-opensource-mocking-framework-for-net)](https://stackoverflow.com/questions/807646/looking-for-the-best-opensource-mocking-framework-for-net)
+
 ### ASP.NET Core
 We chose ASP.NET Core as the web server because it is a widely used web server for .NET applications with a lot of examples and documentation available online.
 
