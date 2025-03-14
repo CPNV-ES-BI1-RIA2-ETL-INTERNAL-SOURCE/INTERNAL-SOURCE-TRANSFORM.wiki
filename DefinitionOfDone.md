@@ -8,7 +8,7 @@
   - Delete old features (local and distant) after merge
 - Branch and commit strategies are strictly applied
   - Make sure that the prefix verb (when using conventional commits) used at the time of commit is the correct one.
-  - The name of a feature is in snake_case : `feature/feature_branch`.
+  - The name of a feature is in snake_case : `feature/<feature_branch>`.
   - A feature branch corresponds to a task or story. In the event of a refactor or fixes related to this feature, it can be reopened (don't make a refactor/feature_name branch).
 - A global refactor impacting the whole project can be done directly on develop branch.
 ## Development practices
