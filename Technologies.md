@@ -62,10 +62,10 @@ Even better, there are a lot of examples to create microservices with it.
 
 ### Newtonsoft.Json
 
-We use **Newtonsoft.Json** instead of the default `JsonSerializer` from the .NET standard library. Here are the reasons why we chose it:
+We use [**Newtonsoft.Json**](https://www.newtonsoft.com/json) instead of the default [JsonSerializer](https://learn.microsoft.com/en-us/dotnet/api/system.text.json.jsonserializer?view=net-9.0) from the .NET standard library. Here are the reasons why we chose it:
 
-- **Mature Ecosystem & Proven Reliability**: Newtonsoft.Json has been around longer and provides extensive documentation and community support.
-- **Advanced Features**: It offers robust features such as custom converters, advanced serialization settings, and flexible handling of polymorphic types, which are critical for our project (especially when dealing with dynamic untyped inputs).
+- **[Mature Ecosystem & Proven Reliability](https://www.linkedin.com/pulse/newtonsoftjson-vs-systemtextjson-developers-vinod-singh-rautela-r7gkc)**: Newtonsoft.Json has been around longer and provides extensive documentation and community support.
+- **[Advanced Features](https://learn.microsoft.com/en-us/dotnet/standard/serialization/system-text-json/migrate-from-newtonsoft?pivots=dotnet-9-0)**: It offers robust features such as custom converters, advanced serialization settings, and flexible handling of polymorphic types, which are critical for our project (especially when dealing with dynamic untyped inputs).
 - **Better Non-ASCII Character Handling**: Newtonsoft.Json has better support for handling non-ASCII characters and encoding issues, which is essential for internationalization and localization (this project is designed to be used with french documents).
 
 ## Astah UML 10
