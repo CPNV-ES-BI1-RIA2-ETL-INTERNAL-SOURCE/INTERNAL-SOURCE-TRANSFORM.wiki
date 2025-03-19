@@ -61,6 +61,24 @@ Moq is ideal when testing behavior-driven components and is the standard when us
 - [Moq vs NSubstitute vs FakeItEasy - Which one to choose?](https://blog.elmah.io/moq-vs-nsubstitute-vs-fakeiteasy-which-one-to-choose/)
 - [Looking for the best opensource Mocking framework for .net](https://stackoverflow.com/questions/807646/looking-for-the-best-opensource-mocking-framework-for-net)
 
+### Logging with Serilog
+We chose [Serilog](https://serilog.net/) as the logging library because it is a popular and versatile logging library for .NET applications.
+We wanted a logging library that could easily integrate with .NET applications using the standard [ILogger interface from the standard library](https://learn.microsoft.com/fr-fr/dotnet/api/microsoft.extensions.logging.ilogger?view=net-9.0-pp), has a support for ASP.net, can log in a structured format, and has a large support of sinks (e.g., console, file, database, etc.).
+We compared it with other logging libraries like [NLog](https://dotnettutorials.net/lesson/serilog-vs-nlog-in-asp-net-core-web-api/) and [log4net](https://blog.elmah.io/serilog-vs-log4net/), but Serilog was the best choice for our project.
+If we don't wanted to rely on an external dependency, we could have used the default logging library from .NET and implement our own file sink, but it would have been more work (additional code to maintain, need to manually implement file logging, structured logging and log rotation).
+#### Advantages of Serilog:
+- One of the best [documentation and community support](https://towardsdev.com/choosing-the-right-logging-framework-for-your-net-application-serilog-vs-log4net-vs-nlog-6c1bd87487e7)
+- Light and simple to use and configure (Seamless integration with Microsoft.Extensions.Logging)
+- Extensible
+- Structured logging
+- Large number of sinks
+#### Disadvantages of Serilog:
+- Add a dependency to the project
+- Performance overhead (negligible)
+- Limited Built-in Sinks (we need an additional package for file logging)
+- Serilog's file sink (Serilog.Sinks.File) provides basic log file management (e.g., rolling files by date or size), but it may not cover all edge cases (e.g., custom retention policies).
+- Dependency on Newtonsoft.Json (but it is already used in the project)
+
 ### ASP.NET Core
 We chose ASP.NET Core as the web server because it is a widely used web server for .NET applications with a lot of examples and documentation available online.
 
