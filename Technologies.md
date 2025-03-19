@@ -42,17 +42,17 @@ Note : *Previously, some of the solution's C# projects used NUnit, but to standa
 #### Moq
 [Moq](https://github.com/devlooped/moq) is a **lightweight and [widely used](https://www.reddit.com/r/dotnet/comments/1ebw40n/moq_v_nsubstitute_v_fakeiteasy_nuget_download/?rdt=34821)** mocking framework for .NET, offering flexibility and ease of use.  
 
-### **Advantages:**  
+##### **Advantages:**  
 - **Less boilerplate:** No need to manually implement fake dependencies.  
 - **Powerful verification:** Supports argument validation and call tracking.  
 - **Seamless integration:** Works well with dependency injection.  
 - **Improved readability:** Concise and maintainable test code.  
 
-### **Disadvantages:**  
+##### **Disadvantages:**  
 - **External dependency:** Requires adding the Moq package.  
 - **Limited to method calls:** May not cover all testing needs, such as state-based assertions.  
 
-### **Alternatives:**  
+##### **Alternatives:**  
 - **Manual fakes**: Full control but require extra effort.  
 - **Other frameworks (e.g., NSubstitute)**: Simpler syntax but fewer features and less used.
 
