@@ -7,7 +7,9 @@
 ## When the sprint start
 ### Branching Workflow
 - Ensure that the team understands and agrees on the **Gitflow Workflow**:
-  - Branches follow the [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
+  - Branches follow the [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). With two clarifications :
+    - If a new version of develop is released, you can rebase (preferred over merge to keep working tree clean) your feature branch on it.
+    - To minimize merge conflicts, it's allowed to take another feature branch in your own (generally for features that are almost finished or under review). BUT you MUST have merged the parent branch on develop before proposing a pull request on the feature that depends on it.
   - Feature branches are named in **snake_case**: `feature/<feature_branch>`.
   - A feature branch corresponds to a **single task or story**. Refactors or fixes related to the feature should be done on the same branch.
   - Global refactors impacting the entire project can be done directly on the `develop` branch.
