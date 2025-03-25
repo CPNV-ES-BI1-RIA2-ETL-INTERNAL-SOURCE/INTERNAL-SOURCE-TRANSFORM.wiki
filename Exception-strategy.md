@@ -18,9 +18,9 @@ In our project, we want to maintain inheritance from different system exceptions
 ### Alternatives Analysis
 | Approach                | Pros                                  | Cons                                  |
 |-------------------------|---------------------------------------|---------------------------------------|
-| **Marker Interface**    | Simple catch blocks; No reflection   | Violates .NET design guidelines[9]    |
-| **Base Class**          | Idiomatic; Supports shared logic     | Requires breaking system inheritance[1][6] |
-| **Custom Attribute**    | .NET-recommended; Flexible metadata  | Reflection overhead; No compile checks[3][8] |
+| **Marker Interface**    | Simple catch blocks; No reflection   | Violates .NET design guidelines        |
+| **Base Class**          | Idiomatic; Supports shared logic     | Requires breaking system inheritance   |
+| **Custom Attribute**    | .NET-recommended; Flexible metadata  | Reflection overhead; No compile check  |
 
 ---
 
