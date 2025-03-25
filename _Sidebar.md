@@ -4,7 +4,7 @@
 - [Home](Home)
 - [Definition of Done](DefinitionOfDone)
 - [Technologies](Technologies)
-- [Exception strategy](Exception strategy)
+- [Exception strategy](Exceptionstrategy)
 
 ## Features
 - [Business Transformer](BusinessTransformer)
