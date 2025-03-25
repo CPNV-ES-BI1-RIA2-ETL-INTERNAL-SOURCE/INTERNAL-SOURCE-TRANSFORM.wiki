@@ -34,7 +34,7 @@ In our project, we want to maintain inheritance from different system exceptions
   public class BusinessTransformerFormatException : FormatException { ... }
   ```
 
-But this will be at the cost of a lot of boilerplate if we want to catch exceptions and performance problems : 
+But this will be at the cost of a lot of boilerplate if we want to catch exceptions (+ performance problems) : 
 ```csharp
 try { ... }
 catch (Exception ex) when (ex.GetType().GetCustomAttribute<BusinessTransformerExceptionAttribute>() != null)
