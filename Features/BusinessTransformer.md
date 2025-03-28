@@ -34,7 +34,6 @@ For this project, we have two parts :
 
 ### Example of mapping
 See example of mapping here : https://github.com/CPNV-ES-BI1-RIA2-ETL-INTERNAL-SOURCE/INTERNAL-SOURCE-TRANSFORM/blob/develop/BusinessTransformerTests/Data/Mapping/Mapping.json
-```
 
 - **Explanation of the mapping:**
 At the root level, we have two `FieldMapping` objects with these properties:
