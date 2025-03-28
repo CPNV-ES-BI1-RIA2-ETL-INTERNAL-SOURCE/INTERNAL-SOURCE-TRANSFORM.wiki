@@ -33,53 +33,7 @@ For this project, we have two parts :
 - Note that, to catch all project related exception, we use interfaces instead of concrete classes so we can reserve inheritance for custom typed system exception like `ArgumentException`.
 
 ### Example of mapping
-- **Input Schema:**
-```json
-[
-  {
-    "from": 0,
-    "onlyBag": true,
-    "name": "Name",
-    "methods": [
-      {
-        "name": "RemovePrefixes",
-        "parameters": {
-          "prefixes": ["Bahnhof","Station"],
-          "separator": "/"
-        }
-      }
-    ]
-  },
-  {
-    "from": 2,
-    "name": "Departures",
-    "methods": [
-      {
-        "name": "ProcessArray",
-        "parameters": {
-          "fields": [
-            {
-              "from": "Ligne",
-              "name": "Train",
-              "methods": [
-                {
-                  "name": "Regex",
-                  "parameters": {
-                    "pattern": "(?<G>[A-Z]+)\\s*(?<L>\\d+)?"
-                  }
-                },
-                {
-                  "name": "EmptyToNull",
-                  "parameters": {}
-                }
-              ]
-            }
-          ]
-        }
-      }
-    ]
-  }
-]
+See example of mapping here : https://github.com/CPNV-ES-BI1-RIA2-ETL-INTERNAL-SOURCE/INTERNAL-SOURCE-TRANSFORM/blob/develop/BusinessTransformerTests/Data/Mapping/Mapping.json
 ```
 
 - **Explanation of the mapping:**
